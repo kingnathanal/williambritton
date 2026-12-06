@@ -24,7 +24,7 @@ export const experience = [
     years: 'Dec 2026 — Present',
     position: 'Staff Cyber Security Engineer',
     highlights: [
-      'Focus: application identity and authorization for internal services.'
+      'Focus: enhancing API security for services running in GM data centers and in the cloud.'
     ]
   },
   {
