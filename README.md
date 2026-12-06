@@ -1,6 +1,6 @@
 # William Britton Portfolio
 
-Personal portfolio for [Will Britton](https://www.williambritton.dev), a Staff Software Engineer focused on cloud platforms, Kubernetes, and developer enablement.
+Personal portfolio for [Will Britton](https://www.williambritton.dev), a staff engineer with experience in software development, cloud platforms, and developer enablement.
 
 The current experience uses the **Quiet Systems** design direction: a focused, editorial portfolio that highlights platform engineering work, skills, career history, research, and side projects. The previous Vue 2 site is preserved as a static archive at [`/v1/`](https://www.williambritton.dev/v1/).
 
