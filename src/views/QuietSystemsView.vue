@@ -19,7 +19,7 @@ const platformSkills = Object.entries(skills)
 <template>
   <section class="quiet-systems">
     <header class="site-header">
-      <p>Staff Software Engineer · Distributed Systems & Cloud Platforms</p>
+      <p>Staff Engineer · Distributed Systems & Cloud Platforms</p>
       <a :href="contactLinks[2].href">Start a conversation ↗</a>
     </header>
 
@@ -94,8 +94,8 @@ const platformSkills = Object.entries(skills)
           <p class="kicker">04 / How I help teams move</p>
           <h2>Good platform work makes the next right thing easier.</h2>
           <p>
-            I help tenant teams adopt the platform through reusable infrastructure, clear operational
-            standards, and hands-on support.
+            My platform work has helped teams ship and operate software through reusable
+            infrastructure, clear operational standards, and hands-on support.
           </p>
         </div>
         <div class="enablement-list">

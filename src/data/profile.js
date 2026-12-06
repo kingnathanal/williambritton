@@ -7,7 +7,7 @@ export const contactLinks = [
 ]
 
 export const professionalSummary =
-  "I'm a Staff Software Engineer and technical lead at General Motors, with 16+ years across software engineering, production operations, and platform engineering. I lead Atmos compute and networking work for shared Azure infrastructure supporting approximately 490 onboarded teams. My DevOps experience dates to 2013, and I hold an M.S. in Computer Science from Eastern Michigan University."
+  "I started out building software, then got curious about what it takes to keep it running well. Over 16 years, that curiosity has taken me from application development and production operations to building cloud platforms and leading engineering teams. I like solving problems that slow teams down so the next team has an easier time shipping and running software. I hold an M.S. in Computer Science from Eastern Michigan University."
 
 export const skills = {
   'Cloud & orchestration': ['Azure', 'AKS', 'GCP', 'GKE', 'Kubernetes', 'Karpenter', 'Istio', 'Docker'],
@@ -21,16 +21,25 @@ export const skills = {
 export const experience = [
   {
     name: 'General Motors',
-    years: 'Mar 2023 — Present',
-    position: 'Staff Software Engineer',
+    years: 'Dec 2026 — Present',
+    position: 'Staff Cyber Security Engineer',
     highlights: [
-      'Technical lead for the Atmos compute and networking team, guiding shared Azure infrastructure supporting approximately 490 onboarded teams. Partners with tenants to resolve migration blockers and build reusable infrastructure and self-service capabilities.',
+      'Focus: application identity and authorization for internal services.'
+    ]
+  },
+  {
+    name: 'General Motors',
+    years: 'Mar 2023 — Dec 2026',
+    position: 'Staff Software Engineer',
+    context: 'Atmos platform',
+    highlights: [
+      'Led Atmos compute and networking for shared Azure infrastructure supporting more than 400 onboarded teams. Partnered with teams to resolve migration blockers and build reusable infrastructure and self-service capabilities.',
       'Delivered the initial multi-tenant GCP foundation with identity federation, GKE custom ComputeClasses, Argo tooling, OpenTelemetry, and Datadog.',
-      'Implemented Karpenter-based self-service node pools for GPU and specialized workloads; manages AKS operations and Istio ingress within enterprise security and network policies.',
-      'Defines Terraform and Terragrunt standards, Azure DevOps and GitHub Actions pipelines, and Argo CD GitOps deployment patterns.',
-      'Helps define compute and network SLOs and platform observability with OpenTelemetry and Datadog; builds cluster health checks that trigger automated remediation.',
+      'Implemented Karpenter-based self-service node pools for GPU and specialized workloads; managed AKS operations and Istio ingress within enterprise security and network policies.',
+      'Defined Terraform and Terragrunt standards, Azure DevOps and GitHub Actions pipelines, and Argo CD GitOps deployment patterns.',
+      'Helped define compute and network SLOs and platform observability with OpenTelemetry and Datadog; built cluster health checks that trigger automated remediation.',
       'Implemented self-service DNS A-record provisioning and automated subnet CIDR allocation with NetBox and Terraform.',
-      'Mentors engineers through technical demonstrations, game days, and hands-on troubleshooting. Received the General Motors Critical Technical Talent Award.'
+      'Mentored engineers through technical demonstrations, game days, and hands-on troubleshooting. Received the General Motors Critical Technical Talent Award.'
     ]
   },
   {
@@ -140,7 +149,7 @@ export const personalProjects = [
 ]
 
 export const bio =
-  'William Britton Jr is a Staff Software Engineer with 16+ years across software engineering, production operations, and platform engineering, including DevOps experience dating to 2013. At General Motors, he is technical lead for Atmos compute and networking, guiding shared Azure infrastructure supporting approximately 490 onboarded teams. He delivered the initial multi-tenant GCP foundation. His work includes Kubernetes, self-service compute and networking, infrastructure as code, GitOps, observability, and tenant enablement. He completed an M.S. in Computer Science at Eastern Michigan University, with gray-failure detection research published in IEEE Xplore for ICMLA 2026. AWS EC2 experience comes from personal and research projects.'
+  'William Britton Jr is a staff engineer with over 16 years across software development, production operations, and platform engineering. At General Motors, he previously led Atmos compute and networking and delivered the initial multi-tenant GCP foundation. His work spans Kubernetes, self-service infrastructure, GitOps, observability, and mentoring engineers. He holds an M.S. in Computer Science from Eastern Michigan University, and his gray-failure detection research was published in IEEE Xplore for ICMLA 2026.'
 
 // Verified against the official ICMLA 2026 program on October 4, 2026.
 export const conferenceResearch = {
